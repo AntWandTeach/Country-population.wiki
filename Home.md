@@ -13,4 +13,4 @@ Time series prediction is interesting project for studying Data Analysis. Popula
 ## What are we looking for?
 * Studying how to predict time series
 * Compare methods and find the best
-* Develop our own framework for time series predict (?)
+* Develop our own framework for time series prediction (?)
